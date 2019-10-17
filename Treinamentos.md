@@ -9,7 +9,7 @@
 3 - [Selenium](https://www.youtube.com/watch?v=eHNK0S4nRHY&list=PLwvciq9_Z6RgvewjQx5mqvh_vYriXJh62) <br>
 4 - [Teste Link](https://www.youtube.com/watch?v=4OPDwRKQYK4&list=PLaq0PHmtiBS6VkjX94Xc4kJpPFLIHexIx) <br>
 5 - [Cucumber](https://www.youtube.com/watch?v=XIfTQG0rEvU&list=PL_t7yQMUANt1onY1arO0LakvlUA5cp9I0) <br>
-
+5.1 [https://www.youtube.com/watch?v=PTSdgPiZG10](https://www.youtube.com/watch?v=PTSdgPiZG10) <br>
 
 6 - [MINI CURSO CTFL - CERTIFIED TESTER FOUNDATION LEVEL - PARTE 1](https://www.youtube.com/watch?v=VFy5En6irBY) <br>
 7 - [MINI CURSO CTFL - CERTIFIED TESTER FOUNDATION LEVEL - PARTE 2](https://www.youtube.com/watch?v=zyD49oid6hY) <br>
