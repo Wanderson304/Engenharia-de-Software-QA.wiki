@@ -11,7 +11,7 @@ Sobre as certificações [Saiba Mais](https://www.profissionaisti.com.br/2018/03
 **Nível Advanced** <br>
 
 3.0 - [CTEL-TA (Test Automation)](https://www.bstqb.org.br/sobre-ctfl) <br>
-4.1 - [CTAL-TM (Test Manager)](https://www.bstqb.org.br/sobre-ctfl) <br>
+3.1 - [CTAL-TM (Test Manager)](https://www.bstqb.org.br/sobre-ctfl) <br>
 
 **Nível Expert** <br>
 
