@@ -3,7 +3,7 @@
 
 **Básico**
 
-0 - [Curson Teste de Software](https://www.youtube.com/watch?v=7nUsxS2wq58&list=PLXA_pBs_r_hLvfggzounNlE7VymWhmKtv) <br>
+0 - [Curson Teste de Software](https://www.youtube.com/watch?v=7nUsxS2wq58&list=PLXA_pBs_r_hLvfggzounNlE7VymWhmKtv) - ... <br>
 1 - [Teste funcional](https://www.youtube.com/watch?v=Z8n5wxIXQ8o) <br>
 2 - [Teste não-funcional](https://www.youtube.com/watch?v=2m_Nlqtr4qA) <br>
 4 - [Teste Link - Visão Geral](https://www.youtube.com/watch?v=hnOAae13pNI&list=PLcsiioz7AyIVgz7zZUZH7wO-bVrB439Mk)<br>
