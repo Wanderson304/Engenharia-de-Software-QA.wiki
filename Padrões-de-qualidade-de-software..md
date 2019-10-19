@@ -1,12 +1,9 @@
 
 **Padrões de qualidade de software.**
 
-**IEEE**
-
-[IEEE 610](https://www.bstqb.org.br/uploads/glossario/glossario_introducao_3.2br.pdf) -  Standard Glossary of Software Engineering Terminology<br>
-[IEEE 829](https://artedotestedesoftware.wordpress.com/tag/ieee-829/) - Padrão para Documentação de Testes de Software<br>
-
 **ISO**
+
+[Família ISO/IEC 25000](https://iso25000.com/index.php/normas-iso-25000) - Qualidade de Produto de Software<br>
 
 [ISO/IEC 2500](https://iso25000.com/index.php/normas-iso-25000) - Gerenciamento de Qualidade<br> 
 [ISO/IEC 2501](https://iso25000.com/index.php/normas-iso-25000) - Modelo de Qualidade<br> 
