@@ -5,7 +5,6 @@ Sobre as certificações [Saiba Mais](https://www.profissionaisti.com.br/2018/03
 
 **Nível Foundation** <br>
 
-0 - [CBTS](http://www.alats.org.br/portal/info-sobre-cbts.html) <br>
 1 - [CTFL Foundation Level](https://www.bstqb.org.br/) <br>
 2 - [CTFL Agile Tester](https://www.bstqb.org.br/sobre-ctfl) <br>
 
