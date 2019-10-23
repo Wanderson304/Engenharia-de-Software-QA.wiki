@@ -10,4 +10,4 @@
 [QAsampameeting](https://medium.com/qa-sampa-meeting) - Blog<br>
 [Qualidade de Software](http://qualidade-de-software.blogspot.com/) - Blog<br>
 [Arte do teste de Software](https://artedotestedesoftware.wordpress.com) - Blog<br>
-[One Day Testing](https://blog.onedaytesting.com.br/) <br>
+[One Day Testing](https://blog.onedaytesting.com.br/) - Blog<br>
