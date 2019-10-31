@@ -11,3 +11,4 @@
 [Qualidade de Software](http://qualidade-de-software.blogspot.com/) - Blog<br>
 [Arte do teste de Software](https://artedotestedesoftware.wordpress.com) - Blog<br>
 [One Day Testing](https://blog.onedaytesting.com.br/) - Blog<br>
+[Take.net](https://take.net/blog/) <br>
