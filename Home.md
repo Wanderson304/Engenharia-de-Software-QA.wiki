@@ -4,7 +4,8 @@
 - Focar em testes funcionais (Caixa Preta) <br>
 - Se especializar em teste automatizados para ambiente de BI<br>
 - Se especializar em teste automatizados com Selenium<br>
-- Habilidades com teste automatizados de API com Python <br>
+- Se especializar em teste automatizados de API com Python <br>
+- Se especializar em teste automatizados para Web com Python <br>
 
 
 
