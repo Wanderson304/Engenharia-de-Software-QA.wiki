@@ -1,6 +1,15 @@
-**Treinamento QA Python**
+**Treinamentos de QA**
+
+ _Em analises_
+
+**Formação linguas (Linkar)** <br>
+**Formação matemática (Linkar)** <br>
+**Formação Básica em informatica (Linkar)** <br>
+
 
 **Formação Teste Python**
+
+**Formação programação Python e SQL**
 
 10.1 - [Live de Python #75 - Testes de unidade](https://www.youtube.com/watch?v=Sr9lUR1COpU&list=PLOQgLBuj2-3K1hb7XgkGPb4S9YNIeHsPk&index=6) <br>
 10.2 - [Live de Python #76 - Testes de unidade p.II - Dublês de teste](https://www.youtube.com/watch?v=mOrsJwY2038&list=PLOQgLBuj2-3K1hb7XgkGPb4S9YNIeHsPk&index=5)<br>
